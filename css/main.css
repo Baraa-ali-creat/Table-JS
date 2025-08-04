@@ -1,0 +1,146 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f3f6f9;
+  padding: 40px 15px;
+  text-align: center;
+  scroll-behavior: smooth;
+}
+
+/* KeyFrames */
+@keyframes slideDown {
+  0% {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Container */
+.container {
+  width: 100%;
+  max-width: 900px;
+  background-color: #fff;
+  padding: 25px 30px;
+  margin: 5% auto;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+/* Add Div */
+.add {
+  padding: 20px 40px;
+  width: fit-content;
+  margin: 0 auto 50px auto;
+  box-shadow: 0 0 3px rgb(10, 155, 180);
+  border-radius: 20px;
+  transition: 0.3s all;
+  animation: slideDown 1s ease forwards;
+  display: none;
+  position: relative;
+}
+
+.add:hover {
+  box-shadow: 0 0 10px rgb(10, 155, 180);
+}
+
+.add button {
+  margin-top: 20px;
+  font-weight: bold;
+  padding: 10px 12px;
+  font-size: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  width: 100px;
+  cursor: pointer;
+  transition: 0.3s all;
+}
+
+.add .add-btn-div:hover {
+  background-color: #007bff;
+  color: #fff;
+}
+
+/* Filters */
+.info-div {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+  align-items: flex-end;
+}
+
+.info-div > div {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 200px;
+}
+
+.info-div input,
+.info-div select,
+.info-div button,
+.add input {
+  padding: 10px 12px;
+  font-size: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  transition: border-color 0.3s;
+}
+
+.info-div button {
+  width: 300px;
+  cursor: pointer;
+  transition: 0.3s all;
+}
+
+.info-div button:hover,
+.add button:hover {
+  background-color: #cbc5c5;
+}
+
+.info-div input:focus,
+.info-div select:focus,
+.add input:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+/* Table */
+.table-div {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: #fff;
+}
+
+thead {
+  background-color: #007bff;
+  color: #fff;
+}
+
+th,
+td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+  font-size: 15px;
+}
+
+tbody tr:hover {
+  background-color: #f1f1f1;
+}

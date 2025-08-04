@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/main.css" />
+    <title>JS Web Page</title>
+  </head>
+
+  <body>
+    <div class="add" id="add">
+      <input type="text" class="add-name" id="addName" placeholder="Name" />
+      <input type="email" class="add-email" id="addEmail" placeholder="Email" />
+      <input type="text" class="add-city" id="addCity" placeholder="City" />
+      <input
+        type="number"
+        class="add-salary"
+        id="addSalary"
+        placeholder="Salary"
+      />
+      <br />
+      <button class="add-btn-div" id="addBtnDiv">Add</button>
+    </div>
+    <div class="container">
+      <!-- Start Info Div -->
+      <div class="info-div">
+        <input
+          type="text"
+          id="nameInput"
+          class="name-input"
+          placeholder="Search By Name"
+        />
+        <input
+          type="text"
+          id="salaryInput"
+          class="salary-input"
+          placeholder="Search By Salary"
+        />
+        <button id="addBtn">Add New Person</button>
+      </div>
+      <!-- End Info Div -->
+      <!-- Start Table Div -->
+      <div class="table-div">
+        <table border="1">
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Email</th>
+              <th>City</th>
+              <th>Salary</th>
+            </tr>
+          </thead>
+          <tbody id="tableBody"></tbody>
+        </table>
+      </div>
+      <!-- End Table Div -->
+    </div>
+    <script src="main.js"></script>
+  </body>
+</html>
